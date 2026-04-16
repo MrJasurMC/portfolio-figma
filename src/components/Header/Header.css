@@ -11,29 +11,35 @@
     align-items: center;
     gap: 12px;
 }
-.header-logo h1{
+
+.header-logo h1 {
     color: #FFFFFF;
     font-size: 20px;
     font-weight: 700;
 }
-.header-ul{
+
+.header-ul {
     display: flex;
     align-items: center;
     gap: 32px;
 }
-.header-ul li a{
+
+.header-ul li a {
     color: #94A3B8;
     font-size: 12px;
     font-weight: 400;
     transition: color 0.2s ease;
 }
-.header-ul li a:hover{
+
+.header-ul li a:hover {
     color: #FFFFFF;
 }
-.header-ul li a:focus{
+
+.header-ul li a:focus {
     color: #FFFFFF;
 }
-.header-button{
+
+.header-button {
     width: 123px;
     height: 30px;
     padding: 7.6px 22.8px;
@@ -46,15 +52,35 @@
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.header-button:hover{
+
+.header-button:hover {
     transform: translateY(-1px);
     box-shadow: 0 4px 16px rgba(77, 142, 255, 0.35);
 }
-.header-button:active{
+
+.header-button:active {
     transform: translateY(0);
     box-shadow: 0 2px 8px rgba(77, 142, 255, 0.2);
 }
-.header-button:focus{
+
+.header-button:focus {
     outline: 2px solid #ADC6FF66;
     outline-offset: 2px;
+}
+
+@media (max-width: 390px) {
+    .header-logo {
+        font-size: 20px;
+    }
+
+    .header-ul {
+        display: none;
+    }
+    .header-button{
+        height: 56px;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
 }

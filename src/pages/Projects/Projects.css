@@ -68,6 +68,7 @@
     gap: 30px;
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
+
 .project-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(173, 198, 255, 0.08);
@@ -129,6 +130,7 @@
     font-family: 'Space Grotesk';
     transition: gap 0.2s ease, opacity 0.2s ease;
 }
+
 .project-card a:hover {
     gap: 9px;
     opacity: 0.85;
@@ -181,6 +183,7 @@
     display: flex;
     align-items: center;
 }
+
 .archive-sources-card {
     padding: 8px 16px;
     display: flex;
@@ -201,16 +204,19 @@
     letter-spacing: 1px;
     line-height: 15px;
 }
-.archive-sources-card h3{
+
+.archive-sources-card h3 {
     color: #FFFFFF;
     font-size: 14px;
     font-weight: 400;
     font-family: Inter;
 }
-.borderless{
+
+.borderless {
     border: none;
 }
-.archive-text button{
+
+.archive-text button {
     padding: 12px 32px;
     background-color: #FFFFFF;
     border-radius: 6px;
@@ -218,19 +224,59 @@
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-.archive-text button:hover{
+
+.archive-text button:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 18px rgba(255, 255, 255, 0.15);
 }
-.archive-text button:active{
+
+.archive-text button:active {
     transform: translateY(0);
     box-shadow: none;
 }
-.archive-text button a{
+
+.archive-text button a {
     color: #0B1326;
     font-size: 12px;
     font-weight: 700;
     font-family: Space Grotesk;
     letter-spacing: 1.2px;
     line-height: 16px;
+}
+
+@media (max-width: 390px) {
+    .projects{
+        overflow-x: hidden;
+    }
+    .projects-hero {
+        width: 342px;
+        height: 309px;
+        padding: 40px 24px;
+        display: flex;
+        flex-direction: column;
+    }
+    .projects-h{
+        flex-direction: column;
+        font-size: 40px;
+    }
+    .projects-hero p{
+        width: 100%;
+    }
+    .projects-cards{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .project-card{
+        width: 342px;
+        height: 439px;
+    }
+    .project-card img{
+        width: 100%;
+    }
+    .archive{
+        flex-direction: column;
+    }
+    .archive-img img{
+        width: 100%;
+    }
 }

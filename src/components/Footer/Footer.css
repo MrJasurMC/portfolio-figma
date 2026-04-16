@@ -32,3 +32,13 @@
     color: #94A3B8;
     outline: none;
 }
+@media (max-width: 390px){
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .footer p{
+        text-align: center;
+    }
+}

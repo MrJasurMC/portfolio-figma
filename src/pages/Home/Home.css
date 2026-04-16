@@ -65,10 +65,12 @@
     background: linear-gradient(135deg, #ADC6FF 0%, #4D8EFF 100%);
     border: none;
 }
+
 .hero-project:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(77, 142, 255, 0.4);
 }
+
 .hero-project:active {
     transform: translateY(0);
     box-shadow: 0 2px 8px rgba(77, 142, 255, 0.25);
@@ -85,11 +87,13 @@
     backdrop-filter: blur(24px);
     border: 1px solid #42475426;
 }
+
 .hero-contact:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
     border-color: #ADC6FF33;
 }
+
 .hero-contact:active {
     transform: translateY(0);
     box-shadow: none;
@@ -100,31 +104,36 @@
     font-weight: 700;
     color: #FFFFFF;
 }
+
 .experience {
-    width: 1080px ;
+    width: 1080px;
     margin-top: 128px;
     display: flex;
     align-items: center;
     gap: 20px;
 }
-.experience-card{
+
+.experience-card {
     width: 389px;
     height: 136px;
     padding: 32px;
     border-radius: 8px;
     background-color: #131B2E;
 }
+
 .experience-card h3 {
     font-size: 48px;
     font-weight: 700;
     color: #FFFFFF;
 }
+
 .experience-card p {
     font-size: 12px;
     font-weight: 400;
     color: #64748B;
 }
-.manifestos{
+
+.manifestos {
     width: 1080px;
     margin-top: 128px;
     display: flex;
@@ -133,37 +142,44 @@
     flex-direction: column;
     gap: 40px;
 }
-.manifestos-header{
+
+.manifestos-header {
     width: 100%;
     display: flex;
     align-items: end;
     justify-content: space-between;
     gap: 40px;
 }
-.manifestos-logo{
+
+.manifestos-logo {
     width: 400px;
     font-size: 48px;
     font-weight: 700;
     color: #FFFFFF;
 }
-.manifestos-logo span{
+
+.manifestos-logo span {
     color: #ADC6FF;
 }
-.manifestos a{
+
+.manifestos a {
     color: #ADC6FF;
     font-size: 12px;
     font-weight: 400;
     transition: opacity 0.2s ease;
 }
-.manifestos a:hover{
+
+.manifestos a:hover {
     opacity: 0.75;
 }
-.manifestos-cards{
+
+.manifestos-cards {
     display: flex;
     align-items: center;
     gap: 48px;
 }
-.manifestos-card{
+
+.manifestos-card {
     width: 510px;
     height: 500px;
     display: flex;
@@ -172,32 +188,38 @@
     flex-direction: column;
     transition: transform 0.25s ease;
 }
-.manifestos-card:hover{
+
+.manifestos-card:hover {
     transform: translateY(-4px);
 }
-.manifestos-card img{
+
+.manifestos-card img {
     width: 100%;
 }
-.manifestos-card span{
+
+.manifestos-card span {
     color: #ADC6FF;
     font-size: 10px;
     font-weight: 400;
     letter-spacing: 2px;
 }
-.manifestos-card h3{
+
+.manifestos-card h3 {
     color: #FFFFFF;
     font-size: 24px;
     font-weight: 700;
     line-height: 32px;
 }
-.manifestos-card p{
+
+.manifestos-card p {
     width: 354px;
     color: #94A3B8;
     font-size: 16px;
     font-weight: 400;
     line-height: 24px;
 }
-.system{
+
+.system {
     width: 100%;
     height: 100vh;
     margin-top: 40px;
@@ -205,27 +227,32 @@
     align-items: center;
     justify-content: space-between;
 }
-.system-img img{
+
+.system-img img {
     width: 500px;
     height: 500px;
 }
-.system-text{
+
+.system-text {
     display: flex;
     align-items: start;
     flex-direction: column;
     gap: 24px;
 }
-.system-background{
+
+.system-background {
     width: 48px;
     height: 4px;
     background-color: #ADC6FF;
 }
-.system-text h3{
+
+.system-text h3 {
     color: #FFFFFF;
     font-size: 60px;
     font-weight: 700;
 }
-.system-text p{
+
+.system-text p {
     width: 506px;
     color: #C2C6D6;
     font-size: 18px;
@@ -233,12 +260,14 @@
     line-height: 30px;
     font-family: Inter;
 }
-.system-knowledge{
+
+.system-knowledge {
     display: flex;
     align-items: center;
     gap: 12px;
 }
-.system-knowledge-card{
+
+.system-knowledge-card {
     padding: 4px 12px;
     border-radius: 12px;
     background-color: #222A3D;
@@ -247,7 +276,8 @@
     font-weight: 400;
     letter-spacing: 1px;
 }
-.system-btn{
+
+.system-btn {
     color: #FFFFFF;
     font-size: 12px;
     font-weight: 400;
@@ -256,7 +286,8 @@
     align-items: center;
     gap: 16px;
 }
-.system-arrow{
+
+.system-arrow {
     padding: 15px;
     border: 1px solid #424754;
     border-radius: 12px;
@@ -268,11 +299,80 @@
     transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
     cursor: pointer;
 }
-.system-arrow:hover{
+
+.system-arrow:hover {
     border-color: #ADC6FF;
     transform: translateX(3px);
     box-shadow: 0 0 12px rgba(173, 198, 255, 0.15);
 }
-.system-arrow:active{
+
+.system-arrow:active {
     transform: translateX(1px);
+}
+
+@media (max-width: 390px) {
+    .home {
+        padding: 72px 32px;
+        overflow-x: hidden;
+    }
+
+    .hero {
+        width: 326px;
+        height: 619px;
+        padding: 20px;
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        width: 326px;
+        font-size: 60px;
+    }
+
+    .hero p {
+        width: 326px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons button {
+        width: 300px;
+        height: 52px;
+    }
+
+    .experience {
+        flex-direction: column;
+        display: flex;
+        align-items: start;
+        justify-content: start;
+    }
+
+    .experience-card {
+        width: 326px;
+    }
+
+    .manifestos {
+        display: flex;
+        align-items: start;
+    }
+
+    .manifestos-cards {
+        flex-direction: column;
+    }
+
+    .manifestos-card img {
+        width: 326px;
+    }
+
+    .system {
+        align-items: start;
+        justify-content: start;
+        flex-direction: column;
+    }
+
+    .system-img img {
+        width: 326px;
+        height: 326px;
+    }
 }
