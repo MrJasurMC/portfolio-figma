@@ -1,0 +1,147 @@
+.contact {
+    width: 100%;
+    padding-top: 60px;
+    padding-left: 300px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.contact-logo h1 {
+    color: #FFFFFF;
+    font-size: 72px;
+    font-weight: 700;
+    font-family: Inter;
+    line-height: 100%;
+}
+
+.contact-logo h1 span {
+    background: linear-gradient(90deg, #ADC6FF 0%, #4D8EFF 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.contact p {
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 400;
+    color: #94A3B8;
+    letter-spacing: 1.4px;
+}
+
+.email {
+    width: 672px;
+    height: 586px;
+    padding: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid #FFFFFF0D;
+    background-color: #131B2E;
+    gap: 30px;
+}
+
+.input {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input h3 {
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 2.4px;
+}
+
+.input input,
+.input textarea {
+    width: 574px;
+    height: 55px;
+    padding: 18px 16px;
+    border-radius: 4px;
+    background-color: #060E20;
+    border: 1px solid transparent;
+    outline: none;
+    color: #DAE2FD;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.input input:focus,
+.input textarea:focus {
+    border-color: #ADC6FF44;
+    box-shadow: 0 0 0 3px rgba(173, 198, 255, 0.08);
+}
+
+.input input::placeholder,
+.input textarea::placeholder {
+    color: #334155;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: Inter;
+}
+
+.input textarea {
+    height: 128px;
+}
+
+.email-button {
+    width: 574px;
+    height: 64px;
+    background: linear-gradient(90deg, #ADC6FF 0%, #4D8EFF 100%);
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #002E6A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+.email-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(77, 142, 255, 0.45);
+}
+.email-button:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 10px rgba(77, 142, 255, 0.25);
+}
+.email-button:focus {
+    outline: 2px solid #ADC6FF66;
+    outline-offset: 2px;
+}
+
+.email-cordinates {
+    display: flex;
+    align-items: end;
+    gap: 220px;
+}
+
+.email-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.email-links a {
+    color: #DAE2FD;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    letter-spacing: 2.4px;
+    transition: color 0.2s ease;
+}
+.email-links a:hover {
+    color: #ADC6FF;
+}
+.email-links p{
+    color: #64748B;
+    font-size: 12px;
+    font-weight: 400;
+}

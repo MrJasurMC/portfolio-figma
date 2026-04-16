@@ -1,0 +1,236 @@
+.projects {
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+.projects-hero {
+    padding: 64px 52px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.projects-hero-span {
+    padding: 4px 12px;
+    border: 1px solid #ADC6FF33;
+    border-radius: 12px;
+    background-color: #ADC6FF1A;
+    font-size: 10px;
+    font-weight: 700;
+    color: #ADC6FF;
+    letter-spacing: 2px;
+    line-height: 15px;
+}
+
+.projects-h {
+    color: #FFFFFF;
+    font-size: 96px;
+    font-weight: 700;
+    line-height: 100%;
+    font-family: Inter;
+}
+
+.projects-h span {
+    background: linear-gradient(90deg, #ADC6FF 0%, #60A5FA 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.projects-hero p {
+    width: 672px;
+    color: #C2C6D6;
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 29px;
+    font-family: Inter;
+}
+
+.projects-cards {
+    width: 100%;
+    padding: 64px 52px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.project-card {
+    width: 373px;
+    border-radius: 12px;
+    background-color: #131B2E;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(173, 198, 255, 0.08);
+}
+
+.project-card img {
+    border-top-right-radius: 12px;
+    border-top-left-radius: 12px;
+}
+
+.project-card-text {
+    padding: 32px;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.project-card h4 {
+    color: #ADC6FF;
+    font-size: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Space Grotesk';
+    letter-spacing: 1px;
+    line-height: 15px;
+}
+
+.project-card h4 span {
+    color: #C2C6D6;
+}
+
+.project-card h3 {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-weight: 600;
+    font-family: Inter;
+}
+
+.project-card p {
+    color: #C2C6D6;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+}
+
+.project-card a {
+    color: #ADC6FF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    line-height: 16px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Space Grotesk';
+    transition: gap 0.2s ease, opacity 0.2s ease;
+}
+.project-card a:hover {
+    gap: 9px;
+    opacity: 0.85;
+}
+
+.archive {
+    width: 100%;
+    padding: 64px 52px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.archive-text {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.archive-text span {
+    padding: 4px 12px;
+    border: 1px solid #ADC6FF33;
+    background-color: #ADC6FF1A;
+    color: #ADC6FF;
+    font-size: 10px;
+    font-weight: 700;
+    border-radius: 12px;
+    letter-spacing: 2px;
+    line-height: 15px;
+    font-family: Space Grotesk;
+}
+
+.archive-text h3 {
+    color: #FFFFFF;
+    font-size: 36px;
+    font-weight: 700;
+    font-family: Inter;
+}
+
+.archive-text p {
+    color: #C2C6D6;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+}
+
+.archive-sources {
+    display: flex;
+    align-items: center;
+}
+.archive-sources-card {
+    padding: 8px 16px;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    flex-direction: column;
+    border-right: 1px solid #FFFFFF1A;
+}
+
+.archive-sources-card span {
+    margin-left: -10px;
+    border: none;
+    background-color: transparent;
+    color: #64748B;
+    font-size: 10px;
+    font-weight: 700;
+    font-family: Space Grotesk;
+    letter-spacing: 1px;
+    line-height: 15px;
+}
+.archive-sources-card h3{
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: Inter;
+}
+.borderless{
+    border: none;
+}
+.archive-text button{
+    padding: 12px 32px;
+    background-color: #FFFFFF;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.archive-text button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(255, 255, 255, 0.15);
+}
+.archive-text button:active{
+    transform: translateY(0);
+    box-shadow: none;
+}
+.archive-text button a{
+    color: #0B1326;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: Space Grotesk;
+    letter-spacing: 1.2px;
+    line-height: 16px;
+}
